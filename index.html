@@ -99,17 +99,27 @@ header h1 {
     font-size: 23px;
 }
 
-/* PROFILE */
+/* PROFILE FRAME */
 
-.profile-img {
+.profile-frame {
     width: 220px;
     height: 220px;
-    object-fit: contain;
+    margin: 0 auto 15px;
     border-radius: 50%;
+    overflow: hidden;
     border: 3px solid #3b82f6;
     background: rgba(255,255,255,0.05);
     box-shadow: 0 0 25px rgba(59,130,246,0.6);
-    margin-bottom: 15px;
+}
+
+/* PROFILE IMAGE */
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transform: scale(1.15);
 }
 
 .creator-name {
@@ -194,7 +204,7 @@ footer {
         font-size: 14px;
     }
 
-    .profile-img {
+    .profile-frame {
         width: 200px;
         height: 200px;
     }
@@ -227,10 +237,12 @@ footer {
 
     <h2>ABOUT ME</h2>
 
-    <img
-    src="./godzilla.png"
-    alt="Chibi Godzilla Profile"
-    class="profile-img">
+    <div class="profile-frame">
+        <img
+        src="./godzilla.png"
+        alt="Chibi Godzilla Profile"
+        class="profile-img">
+    </div>
 
     <h3 class="creator-name">FRAME</h3>
 
