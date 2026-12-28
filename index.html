@@ -4,100 +4,201 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>NNTCAS COMMUNITY</title>
 
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
 <style>
+
 * {
-box-sizing: border-box;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-margin: 0;
-font-family: Arial, sans-serif;
-background: #0b1120;
-color: white;
+    font-family: Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+
+    background-image:
+    linear-gradient(
+        rgba(8, 14, 27, 0.70),
+        rgba(8, 14, 27, 0.85)
+    ),
+    url("./background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
+
+/* HEADER */
 
 header {
-background: #111c30;
-padding: 22px;
-text-align: center;
-border-bottom: 1px solid #263750;
+    background: rgba(10, 20, 40, 0.85);
+    padding: 22px;
+    border-bottom: 1px solid #2563eb;
 }
 
-header h2 {
-margin: 0;
-letter-spacing: 2px;
+header h1 {
+    color: #60a5fa;
+    font-size: 26px;
+    letter-spacing: 2px;
 }
+
+/* HERO */
 
 .hero {
-text-align: center;
-padding: 85px 20px 65px;
+    padding: 65px 20px 35px;
 }
 
-.hero h1 {
-font-size: 38px;
-margin-bottom: 12px;
+.hero h2 {
+    font-size: 35px;
+    color: white;
+    text-shadow: 0 0 15px #2563eb;
 }
 
 .hero p {
-color: #aab8cc;
-line-height: 1.6;
+    margin-top: 12px;
+    color: #cbd5e1;
+    font-size: 15px;
 }
 
+/* CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* CARDS */
+
 .card {
-background: #17243a;
-max-width: 430px;
-margin: 0 auto 65px;
-padding: 30px 22px;
-border-radius: 18px;
-text-align: center;
-border: 1px solid #30415b;
+    background: rgba(15, 23, 42, 0.88);
+    padding: 30px 20px;
+    margin: 25px auto;
+    border-radius: 18px;
+    border: 1px solid rgba(59, 130, 246, 0.5);
+    box-shadow: 0 0 25px rgba(37, 99, 235, 0.2);
+    backdrop-filter: blur(10px);
 }
 
 .card h2 {
-margin-top: 0;
-margin-bottom: 25px;
+    color: #60a5fa;
+    margin-bottom: 22px;
+    font-size: 23px;
 }
+
+/* PROFILE */
+
+.profile-img {
+    width: 220px;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 50%;
+    border: 3px solid #3b82f6;
+    background: rgba(255,255,255,0.05);
+    box-shadow: 0 0 25px rgba(59,130,246,0.6);
+    margin-bottom: 15px;
+}
+
+.creator-name {
+    font-size: 25px;
+    color: #60a5fa;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.about-text {
+    color: #cbd5e1;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+/* BUTTONS */
 
 .button {
-display: block;
-padding: 16px;
-margin: 14px 0;
-border-radius: 10px;
-text-decoration: none;
-color: white;
-font-weight: bold;
-transition: 0.2s;
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 13px 0;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.25s;
 }
 
-.discord {
-background: #5865F2;
-}
-
-.youtube {
-background: #ff0033;
-}
-
-.contact {
-background: #334155;
-}
-
-.donate {
-background: #168b57;
+.button i {
+    margin-right: 10px;
+    font-size: 18px;
 }
 
 .button:hover {
-opacity: 0.8;
-transform: scale(1.02);
+    transform: translateY(-3px);
+    filter: brightness(1.15);
 }
 
+.discord {
+    background: #5865F2;
+}
+
+.youtube {
+    background: #ff0033;
+}
+
+.contact {
+    background: #334155;
+}
+
+.donate {
+    background: #168b57;
+}
+
+/* FOOTER */
+
 footer {
-background: #111c30;
-text-align: center;
-padding: 25px;
-color: #8796ac;
-font-size: 13px;
+    padding: 25px 15px;
+    margin-top: 35px;
+    background: rgba(10, 20, 40, 0.9);
+    color: #94a3b8;
+    font-size: 13px;
+    border-top: 1px solid #1e40af;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .card {
+        padding: 25px 15px;
+    }
+
+    .button {
+        font-size: 14px;
+    }
+
+    .profile-img {
+        width: 200px;
+        height: 200px;
+    }
+
 }
 
 </style>
@@ -105,49 +206,99 @@ font-size: 13px;
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-<h2>NNTCAS COMMUNITY</h2>
+    <h1>NNTCAS COMMUNITY</h1>
 </header>
 
+<!-- HERO -->
+
 <section class="hero">
-<h1>WELCOME TO NNTCAS</h1>
-<p>
-A Community for Creators and Gamers.<br>
-Connect, Create and Play Together.
-</p>
+    <h2>WELCOME TO NNTCAS</h2>
+    <p>Gaming • Editing • Community</p>
 </section>
+
+<div class="container">
+
+<!-- ABOUT ME -->
 
 <section class="card">
-<h2>JOIN OUR COMMUNITY</h2>
 
-<a class="button discord"
-href="https://discord.gg/NphCPWxrS"
-target="_blank">
-JOIN OUR DISCORD
-</a>
+    <h2>ABOUT ME</h2>
 
-<a class="button youtube"
-href="https://youtube.com/@nntcas"
-target="_blank">
-SUBSCRIBE ON YOUTUBE
-</a>
+    <img
+    src="./godzilla.png"
+    alt="Chibi Godzilla Profile"
+    class="profile-img">
 
-<a class="button contact"
-href="mailto:wuttiphat302556@gmail.com">
-CONTACT US
-</a>
+    <h3 class="creator-name">FRAME</h3>
 
-<a class="button donate"
-href="https://ezdn.app/nntcas"
-target="_blank">
-DONATE / SUPPORT US
-</a>
+    <p class="about-text">
+        Hi, my name is Frame. I'm from Bangkok, Thailand.
+        I'm a video editor and a gamer.
+    </p>
+
+    <p class="about-text">
+        I'm currently in high school, and there's still
+        so much for me to learn!
+    </p>
+
 </section>
 
+<!-- COMMUNITY -->
+
+<section class="card">
+
+    <h2>JOIN OUR COMMUNITY</h2>
+
+    <a class="button discord"
+    href="https://discord.gg/NphCPWxrS"
+    target="_blank"
+    rel="noopener noreferrer">
+
+        <i class="fa-brands fa-discord"></i>
+        JOIN OUR DISCORD
+
+    </a>
+
+    <a class="button youtube"
+    href="https://youtube.com/@nntcas"
+    target="_blank"
+    rel="noopener noreferrer">
+
+        <i class="fa-brands fa-youtube"></i>
+        SUBSCRIBE ON YOUTUBE
+
+    </a>
+
+    <a class="button contact"
+    href="mailto:wuttiphat302556@gmail.com">
+
+        <i class="fa-solid fa-envelope"></i>
+        CONTACT US
+
+    </a>
+
+    <a class="button donate"
+    href="https://ezdn.app/nntcas"
+    target="_blank"
+    rel="noopener noreferrer">
+
+        <i class="fa-solid fa-heart"></i>
+        DONATE / SUPPORT US
+
+    </a>
+
+</section>
+
+</div>
+
+<!-- FOOTER -->
+
 <footer>
-© 2026 NNTCAS COMMUNITY
-<br><br>
-All Rights Reserved.
+    <p>© 2026 NNTCAS COMMUNITY</p>
+    <p>All Rights Reserved.</p>
 </footer>
 
 </body>
